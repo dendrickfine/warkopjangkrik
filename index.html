@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warkop Jangkrik | Ngopi Hemat Gaya Modern</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-locust fa-flip-horizontal"></i> Warkop<span>Jangkrik</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Konsep</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact" class="btn-contact">Hubungi Kami</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Gorengan Naik Kelas <br> Harga Mahasiswa</h1>
+            <p>Tempat nongkrong asik dengan fasilitas WiFi, colokan, dan kopi sachet racikan barista. Murah tapi gak murahan!</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary"><i class="fa-solid fa-utensils"></i> Lihat Menu</a>
+                <a href="https://wa.me/6281234567890" class="btn-secondary"><i class="fa-brands fa-whatsapp"></i> Pesan WA</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="features">
+        <div class="feature-box">
+            <i class="fa-solid fa-wifi feature-icon"></i>
+            <h3>Free WiFi Kencang</h3>
+            <p>Cocok buat nugas atau mabar tanpa lag.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-shield-virus feature-icon"></i>
+            <h3>Higienis & Bersih</h3>
+            <p>Gorengan minim minyak, disajikan tertutup & rapi.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-mug-hot feature-icon"></i>
+            <h3>Racikan Pas</h3>
+            <p>Kopi sachet diseduh dengan teknik yang tepat.</p>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="section-header">
+            <h2>Menu Andalan</h2>
+            <p>Pilih kopi sachet favoritmu & gorengan modern kami</p>
+        </div>
+
+        <div class="menu-container">
+            <div class="menu-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?q=80&w=2069&auto=format&fit=crop" alt="Kopi Kapal Api">
+                    <span class="tag">Best Seller</span>
+                </div>
+                <div class="card-details">
+                    <h3>Kopi Kapal Api Hitam</h3>
+                    <p class="desc">Kopi hitam legendaris, kental dan mantap.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 4.000</span>
+                        <button onclick="pesan('Kopi Kapal Api')" class="btn-add"><i class="fa-solid fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=2000&auto=format&fit=crop" alt="Good Day Cappuccino">
+                </div>
+                <div class="card-details">
+                    <h3>Good Day Cappuccino</h3>
+                    <p class="desc">Kopi gaul dengan buih foam tebal + coklat.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 5.000</span>
+                        <button onclick="pesan('Good Day Cappuccino')" class="btn-add"><i class="fa-solid fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1937&auto=format&fit=crop" alt="ABC Susu">
+                </div>
+                <div class="card-details">
+                    <h3>Kopi ABC Susu</h3>
+                    <p class="desc">Perpaduan kopi dan susu yang pas & nikmat.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 5.000</span>
+                        <button onclick="pesan('Kopi ABC Susu')" class="btn-add"><i class="fa-solid fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1626082927389-e6e7c5614946?q=80&w=2070&auto=format&fit=crop" alt="Risol Mayo">
+                </div>
+                <div class="card-details">
+                    <h3>Risol Mayo Lumer</h3>
+                    <p class="desc">Isian smoked beef, telur, dan mayo premium.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 3.500</span>
+                        <button onclick="pesan('Risol Mayo')" class="btn-add"><i class="fa-solid fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?q=80&w=2070&auto=format&fit=crop" alt="Nugget">
+                </div>
+                <div class="card-details">
+                    <h3>Nugget Ayam Stick</h3>
+                    <p class="desc">Nugget ayam crispy (Porsi isi 4 pcs).</p>
+                    <div class="price-row">
+                        <span class="price">Rp 5.000</span>
+                        <button onclick="pesan('Nugget Ayam')" class="btn-add"><i class="fa-solid fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <h3>Warkop Jangkrik</h3>
+            <p>Jl. PHH Mustafa (Dekat Itenas), Bandung</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Warkop Jangkrik Team. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
